@@ -1,0 +1,30 @@
+.login-card {
+  text-align: center;
+  padding: 80rpx 40rpx;
+}
+
+.logo {
+  margin-bottom: 48rpx;
+}
+
+.logo-text {
+  font-size: 120rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #2D3436;
+  margin-bottom: 24rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #636E72;
+  margin-bottom: 80rpx;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 40rpx;
+}

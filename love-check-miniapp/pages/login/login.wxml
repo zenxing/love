@@ -1,0 +1,17 @@
+<view class="container flex-center" style="min-height: 100vh;">
+  <view class="login-card">
+    <view class="logo">
+      <text class="logo-text">💕</text>
+    </view>
+    <view class="title">情侣恋爱记录</view>
+    <view class="subtitle">记录我们的每一个美好瞬间</view>
+    
+    <button 
+      class="login-btn btn-primary" 
+      open-type="getUserInfo" 
+      bindgetuserinfo="handleLogin"
+    >
+      微信登录
+    </button>
+  </view>
+</view>

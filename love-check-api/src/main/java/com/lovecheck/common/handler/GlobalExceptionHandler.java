@@ -1,3 +1,5 @@
+package com.lovecheck.common.handler;
+
 import com.lovecheck.common.exception.BusinessException;
 import com.lovecheck.common.result.Result;
 import io.jsonwebtoken.JwtException;
